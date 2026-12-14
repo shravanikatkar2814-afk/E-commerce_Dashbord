@@ -3,6 +3,7 @@
 
 ---
 
+
 ## 1. Project Overview
 
 The **E-Commerce Sales Performance Dashboard** is a business intelligence and data visualization project developed using Microsoft Power BI. It provides an interactive analytical view of e-commerce business performance, enabling the monitoring of key performance indicators, profitability trends, product category performance, payment preferences, and geographical distribution.
