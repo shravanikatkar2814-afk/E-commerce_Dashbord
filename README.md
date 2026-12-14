@@ -94,14 +94,33 @@ These insights can support sales performance evaluation, product analysis, and b
 
 ## 9. Repository Structure
 
+## 9. Repository Structure
+
 ```text
-E-Commerce-Sales-Dashboard/
+E-commerce_Dashbord/
 │
-├── Dashboard.pbix
-├── dashboard-preview.png
-|
+├── data/
+│   ├── Details.csv
+│   └── Orders.csv
+│
+├── dashboard/
+│   ├── E_commerce_dashboard.pbix
+│   └── E_commerce_Dashboard.png
+│
+├── assets/
+│   └── dark-gradient.jpg
+│
 └── README.md
 ```
+
+### Directory Description
+
+| Directory / File | Description |
+|---|---|
+| `data/` | Contains the source datasets used for analysis. |
+| `dashboard/` | Contains the Power BI dashboard file and visual preview. |
+| `assets/` | Contains visual assets used in the dashboard. |
+| `README.md` | Provides project documentation and usage instructions. |
 
 ## 10. Installation & Usage
 
